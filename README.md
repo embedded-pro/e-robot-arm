@@ -107,6 +107,7 @@ e-robot-arm/
 ├── targets/                   # Application entry points + platform implementations (host, st, ti)
 ├── tools/                     # Host-side tools: simulator, arm_console, arm_host, simulated_arm
 ├── integration_tests/         # BDD integration tests (cucumber-cpp / Gherkin)
+├── hardware/                  # The arm's mechanics: BOM, drawings, CAD, specification
 ├── infra/                     # Submodules
 │   ├── embedded-infra-lib/    #   bounded containers, build helpers, toolchains
 │   ├── numerical-toolbox/     #   numerical algorithms
@@ -144,6 +145,7 @@ copies of embedded-infra-lib, can-lite and numerical-toolbox rather than fetchin
 | [Arm Composition and Console](documentation/design/arm-console.md)                       | Wiring the arm and driving it from a terminal          |
 | [Simulator Design](documentation/design/simulator.md)                                    | The arm host, targets and threads behind the simulator |
 | [Simulator Screen Design](documentation/design/tool-simulator.md)                        | Layout, controls, flows and look of the simulator      |
+| [Arm Mechanics](hardware/arm-mechanics/README.md)                                        | Parts, part numbers, drawings and specification        |
 | [Documentation Templates](documentation/templates/)                                      | Starting points for new documents                      |
 | [Performance Optimization Guide](documentation/performance-optimization/README.md)       | Embedded performance techniques and cycle budgets      |
 | [AI Agent Instructions](AGENTS.md)                                                       | Development guidelines, patterns and constraints       |
