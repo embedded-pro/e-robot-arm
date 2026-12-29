@@ -1,0 +1,71 @@
+- id: REQ-MEC-001
+  title: Six joints with a spherical wrist
+  shall: >
+    The arm's mechanics shall have six rotary joints in the ortho-parallel layout. The axes of joints 4, 5 and 6 shall
+    meet in one point. No joint's drive shall turn another joint.
+
+- id: REQ-MEC-002
+  title: Reach
+  shall: >
+    The arm's mechanics shall place the tool flange at least 400 mm from the shoulder axis.
+
+- id: REQ-MEC-003
+  title: Payload
+  shall: >
+    The arm's mechanics shall carry 0.25 kg, gripper included, at any reach within the continuous torque of the motors.
+    The centre of the load is 30 mm in front of the tool flange.
+
+- id: REQ-MEC-004
+  title: Gearing play at the tool
+  shall: >
+    The play of the gears of joints 1, 2 and 3 shall together move the tool flange by at most 0.10 mm.
+
+- id: REQ-MEC-005
+  title: Hard stop on every joint
+  shall: >
+    The arm's mechanics shall stop every joint at both ends of its range by contact, without a cable or a belt taking
+    the load.
+
+- id: REQ-MEC-006
+  title: Home switch on every joint
+  shall: >
+    The arm's mechanics shall carry one home switch for each joint, which the joint presses before a hard stop.
+
+- id: REQ-MEC-007
+  title: Holding without power
+  shall: >
+    The shoulder and the elbow shall hold the stretched arm with its payload when their motors and brakes have no
+    power.
+
+- id: REQ-MEC-008
+  title: Guarded pinch points
+  shall: >
+    The arm's mechanics shall cover each belt drive and the gap at the turning base.
+
+- id: REQ-MEC-009
+  title: Strength
+  shall: >
+    Each structural part shall keep a safety factor of at least 2 against yield under a 50 N push at the wrist. The push
+    acts in any direction and adds to the arm's own weight.
+
+- id: REQ-MEC-010
+  title: Parts from common processes
+  shall: >
+    Each made part shall come from laser-cut sheet of at most 6 mm, turning with secondary milling, or powder-bed
+    printing. Bearing seats may be bored afterwards. Every other part shall be a stock item, cut to length if needed.
+
+- id: REQ-MEC-011
+  title: Tool flange
+  shall: >
+    The tool flange shall have the ISO 9409-1-31.5-4-M5 hole pattern.
+
+- id: REQ-MEC-012
+  title: Fixing to the table
+  shall: >
+    The foot of the arm shall have fixing holes for the table, since the stretched arm tips when it stands free.
+
+- id: REQ-MEC-013
+  title: Drives within the drive board
+  shall: >
+    Each joint's motor shall run from a 24 V bus with a rated current of at most 5 A and a position sensor with an
+    index pulse.

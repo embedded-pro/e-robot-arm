@@ -1,0 +1,87 @@
+part_number,description,type,manufacturer,mpn,qty,qty_010,qty_020,qty_030,qty_040,qty_050,qty_060,qty_070,material,process,thickness_mm,size_mm,mass_g,threads,model_name,status,notes
+ARM-101,Foot plate,make,,,1,1,,,,,,,6061-T6,"Laser cut, countersinking",6,210 x 210 x 6,655.2,,foot_plate,drawn,
+ARM-102,Deck,make,,,1,1,,,,,,,6061-T6,"Laser cut, tapping, countersinking",6,140 x 139.9 x 6,204.4,M6,deck,depends on U1,
+ARM-103,Motor plate,make,,,2,1,1,,,,,,6061-T6,"Laser cut, tapping, countersinking",5,60 x 60 x 5,39.8,M5,motor_plate17,depends on U1 U2,
+ARM-104,"Turret plate, lower",make,,,1,,1,,,,,,6061-T6,"Laser cut, tapping",5,210 x 136 x 5,297.9,"M4, M6",turret_plate,depends on U1,
+ARM-105,"Turret plate, upper",make,,,1,,1,,,,,,6061-T6,"Laser cut, countersinking",5,210 x 136 x 5,295.5,,turret_top,depends on U1,
+ARM-106,Shoulder plate,make,,,1,,1,,,,,,6061-T6,"Laser cut, tapping",6,110 x 109 x 6,131.3,M6,upright,depends on U1,
+ARM-107,"Shoulder gusset, front",make,,,1,,1,,,,,,6061-T6,Laser cut,6,97 x 66 x 6,63.9,,gusset,drawn,
+ARM-108,"Shoulder gusset, back",make,,,1,,1,,,,,,6061-T6,Laser cut,6,97 x 66 x 6,63.9,,gusset_back,drawn,
+ARM-109,"Upper arm, gear side",make,,,1,,,1,,,,,6061-T6,"Laser cut, tapping",6,227.9 x 78 x 6,206.7,M4,upper_arm,depends on U1,
+ARM-110,"Upper arm, outer side",make,,,1,,,1,,,,,6061-T6,"Laser cut, tapping, countersinking",5,227.9 x 78 x 5,170.7,M5,arm_outer,depends on U1,
+ARM-111,Elbow motor plate,make,,,1,,,1,,,,,6061-T6,"Laser cut, tapping",5,44 x 44 x 5,18.3,M4,motor_plate14,depends on U1 U2,
+ARM-112,Elbow plate,make,,,1,,,,1,,,,6061-T6,Laser cut,6,78 x 60.4 x 6,64.6,,elbow_plate,depends on U1,
+ARM-113,Elbow brace plate,make,,,1,,,,1,,,,6061-T6,Laser cut,5,60 x 27.5 x 5,21.5,,elbow_brace,drawn,
+ARM-114,Fork base,make,,,1,,,,,1,,,6061-T6,Laser cut,6,110 x 52 x 6,75.7,,fork_base,drawn,
+ARM-115,"Fork plate, belt side",make,,,1,,,,,1,,,6061-T6,"Laser cut, tapping",5,150 x 52 x 5,73.9,M3,fork_left,depends on U2 U4,Bore or ream the bearing seat after cutting
+ARM-116,"Fork plate, plain side",make,,,1,,,,,1,,,6061-T6,Laser cut,5,150 x 52 x 5,59.2,,fork_right,drawn,Bore or ream the bearing seat after cutting
+ARM-201,Forearm spindle,make,,,1,,,,,1,,,6061-T6,"CNC turning, milling",,56 x 56 x 40.7,86.5,"M3, M4",j4_spindle,drawn,g6 bearing seat
+ARM-202,Tool flange,make,,,1,,,,,,,1,6061-T6,"CNC turning, milling",,50.8 x 50 x 49.9,57.0,M5,tool_flange,drawn,g6 bearing seat; ISO 9409-1-31.5-4-M5 pattern
+ARM-301,Encoder cap,make,,,4,1,,,1,1,1,,PA12,MJF print,,46.4 x 46.4 x 41,27.6,,encoder_cap,depends on U2 U3,
+ARM-302,Brake and encoder cap,make,,,2,,1,1,,,,,PA12,MJF print,,62.5 x 49 x 49,38.6,,brake_cap,depends on U2 U3,
+ARM-303,Magnet cup,make,,,4,1,,,1,1,1,,PA12,MJF print,,12 x 10 x 10,0.7,,magnet_cup,depends on U2,
+ARM-304,Long magnet cup,make,,,2,,1,1,,,,,PA12,MJF print,,28 x 9.2 x 9.2,1.7,,long_cup,depends on U2,
+ARM-305,Turning-gap guard,make,,,1,1,,,,,,,PA12,MJF print,,134 x 134 x 19.5,17.0,,skirt,drawn,
+ARM-306,Elbow motor ring,make,,,1,,,1,,,,,PA12,MJF print,,44 x 44 x 8,6.5,,ring_plate14,depends on U1 U2,
+ARM-307,Elbow housing,make,,,1,,,,1,,,,PA12,MJF print,,139.2 x 80 x 49,105.8,,elbow_block,depends on U2 U4,Finish both bearing seats after printing
+ARM-308,"Forearm pulley, 112 teeth",make,,,1,,,,,1,,,PA12,MJF print,,70.8 x 70.8 x 15,32.3,,j4_pulley,drawn,
+ARM-309,"Wrist pulley, 94 teeth",make,,,1,,,,,,1,,PA12,MJF print,,59.3 x 59.3 x 10,23.6,,j5_pulley,drawn,
+ARM-310,Wrist belt cover,make,,,1,,,,,1,,,PA12,MJF print,,154.6 x 68 x 21,34.0,,j5_cover,depends on U4,
+ARM-311,Wrist block,make,,,1,,,,,,1,,PA12,MJF print,,118.9 x 44 x 28,45.2,,wrist_block,depends on U2 U4 U5,Finish the bearing seats and trunnions after printing
+ARM-312,"Tool pulley, 64 teeth",make,,,1,,,,,,,1,PA12,MJF print,,40.2 x 40.2 x 20,16.7,,j6_pulley,depends on U5,Ream the bore after printing
+ARM-313,Tool belt cover,make,,,1,,,,,,1,,PA12,MJF print,,93.2 x 67 x 22.2,17.6,,j6_cover,depends on U4 U5,
+ARM-401,"Strain-wave gear, size 17, 100:1, flange output, 5 mm input bore",buy,PGFUN,TYXC-0062_17,2,1,1,,,,,,,,,,,,gear17,"unconfirmed, U1",Order code to confirm; includes the output flange
+ARM-402,"Strain-wave gear, size 14, 100:1, flange output, 5 mm input bore",buy,PGFUN,0061,1,,,1,,,,,,,,,,,gear14,"unconfirmed, U1",Order code to confirm; includes the output flange
+ARM-403,"BLDC motor 24 V, 26 W, 0.0625 N·m, 42 mm frame",buy,StepperOnline,42BLS40-24-01,5,1,,1,1,1,1,,,,,,,,motor,"unconfirmed, U2",Needs a 5 mm rear shaft
+ARM-404,"BLDC motor 24 V, 52.5 W, 0.125 N·m, 42 mm frame",buy,StepperOnline,42BLS60-24-01,1,,1,,,,,,,,,,,,motor,"unconfirmed, U2",Rear shaft must reach through the brake
+ARM-405,"Power-off brake 24 V, 0.25 N·m, 5 mm bore",buy,StepperOnline,SWB-01,2,,1,1,,,,,,,,,,,brake,to confirm,Bore to confirm
+ARM-406,"Encoder board AS5047P, A/B/Z output, 21 x 17 mm",buy,SmallRobots,AS5047P encoder board,6,1,1,1,1,1,1,,,,,,,,encoder_board,"unconfirmed, U3",Any board with A/B/Z output that fits ARM-301 and ARM-302
+ARM-407,"Magnet 6 x 2 mm, diametrically magnetised",buy,TinyTronics,NEO6x2-DIA,6,1,1,1,1,1,1,,,,,,,,magnet,catalogue,Axial magnets do not work
+ARM-408,"Micro switch, hinge roller lever, solder terminals",buy,Omron,SS-5GL2,6,1,1,1,1,1,1,,,,,,,,home_switch,catalogue,Home switch; NC contact used
+ARM-501,"Ball bearing 30 x 42 x 7, sealed",buy,any,6806-2RS,2,,,,2,,,,,,,,,,bearing,catalogue,
+ARM-502,"Ball bearing 20 x 32 x 7, sealed",buy,any,6804-2RS,2,,,,,2,,,,,,,,,bearing,catalogue,
+ARM-503,"Ball bearing 15 x 24 x 5, sealed",buy,any,6802-2RS,2,,,,,,2,,,,,,,,bearing,catalogue,
+ARM-504,"Closed belt GT2, 6 mm wide, 252 mm, 126 teeth",buy,any,252-2GT-6,1,,,,1,,,,,,,,,,belt,catalogue,
+ARM-505,"Closed belt GT2, 6 mm wide, 300 mm, 150 teeth",buy,any,300-2GT-6,1,,,,,1,,,,,,,,,belt,catalogue,
+ARM-506,"Closed belt GT2, 6 mm wide, 168 mm, 84 teeth",buy,any,168-2GT-6,1,,,,,,1,,,,,,,,belt,"unconfirmed, U5",Hard to find; confirm supply first
+ARM-507,"Pulley GT2, 16 teeth, 5 mm bore, for 6 mm belt",buy,any,GT2-16T-5B-6W,3,,,,1,1,1,,,,,,,,motor_pulley,"unconfirmed, U4",Descriptive code; measure the hub
+ARM-601,"Extrusion 20 x 20 mm, 126 mm, M5 tapped both ends",buy,any,"2020, 126 mm, 2 x M5",4,4,,,,,,,,,,,,,post,to confirm,Length depends on U1 and U2; all four equal
+ARM-602,"Round spacer, aluminium, 10 x 5.3 x 35 mm",buy,any,,8,4,4,,,,,,,,,,,,spacer,to confirm,Length depends on U1
+ARM-603,Round spacer 5 x 2.2 x 6 mm,buy,any,,2,2,,,,,,,,,,,,,spacer,catalogue,
+ARM-604,Round spacer 5 x 2.2 x 10 mm,buy,any,,2,,,2,,,,,,,,,,,spacer,catalogue,
+ARM-605,Round spacer 5 x 2.2 x 15 mm,buy,any,,2,,2,,,,,,,,,,,,spacer,catalogue,
+ARM-606,Rubber stop sleeve 16 x 6.2 x 23 mm,buy,any,,2,,2,,,,,,,,,,,,bumper,catalogue,"Outside, bore, length"
+ARM-607,Rubber stop sleeve 12 x 6.2 x 13 mm,buy,any,,1,1,,,,,,,,,,,,,bumper,catalogue,"Outside, bore, length"
+ARM-608,Rubber stop sleeve 12 x 5.2 x 15 mm,buy,any,,2,,,2,,,,,,,,,,,bumper,catalogue,"Outside, bore, length"
+ARM-609,"Rubber edge trim for 10 mm plate, 60 mm",buy,any,,1,,1,,,,,,,,,,,,cable_trim,catalogue,
+ARM-701,Socket cap screw M2 x 12,buy,any,ISO 4762 - M2 x 12 - 8.8,4,,,,2,,2,,,,,,,,cap_screw,catalogue,
+ARM-702,Socket cap screw M2 x 16,buy,any,ISO 4762 - M2 x 16 - 8.8,2,,,,,2,,,,,,,,,cap_screw,catalogue,
+ARM-703,Socket cap screw M2 x 20,buy,any,ISO 4762 - M2 x 20 - 8.8,2,2,,,,,,,,,,,,,cap_screw,catalogue,
+ARM-704,Socket cap screw M2 x 25,buy,any,ISO 4762 - M2 x 25 - 8.8,2,,,2,,,,,,,,,,,cap_screw,catalogue,
+ARM-705,Socket cap screw M2 x 30,buy,any,ISO 4762 - M2 x 30 - 8.8,2,,2,,,,,,,,,,,,cap_screw,catalogue,
+ARM-706,Socket cap screw M2.5 x 20,buy,any,ISO 4762 - M2.5 x 20 - 8.8,4,,2,2,,,,,,,,,,,cap_screw,catalogue,
+ARM-707,Socket cap screw M3 x 6,buy,any,ISO 4762 - M3 x 6 - 8.8,1,,,,,1,,,,,,,,,cap_screw,catalogue,
+ARM-708,Socket cap screw M3 x 8,buy,any,ISO 4762 - M3 x 8 - 8.8,4,,,,,4,,,,,,,,,cap_screw,catalogue,
+ARM-709,Socket cap screw M3 x 10,buy,any,ISO 4762 - M3 x 10 - 8.8,2,,,,,,2,,,,,,,,cap_screw,catalogue,
+ARM-710,Socket cap screw M3 x 12,buy,any,ISO 4762 - M3 x 12 - 8.8,6,,,,6,,,,,,,,,,cap_screw,catalogue,
+ARM-711,Socket cap screw M3 x 16,buy,any,ISO 4762 - M3 x 16 - 8.8,4,,,,,,4,,,,,,,,cap_screw,catalogue,
+ARM-712,Socket cap screw M3 x 25,buy,any,ISO 4762 - M3 x 25 - 8.8,2,,,,,2,,,,,,,,,cap_screw,catalogue,
+ARM-713,Socket cap screw M4 x 8,buy,any,ISO 4762 - M4 x 8 - 8.8,16,,,4,4,4,4,,,,,,,,cap_screw,catalogue,
+ARM-714,Socket cap screw M4 x 16,buy,any,ISO 4762 - M4 x 16 - 8.8,19,,6,8,1,4,,,,,,,,,cap_screw,catalogue,
+ARM-715,Socket cap screw M4 x 20,buy,any,ISO 4762 - M4 x 20 - 8.8,14,,6,,4,4,,,,,,,,,cap_screw,catalogue,
+ARM-716,Socket cap screw M4 x 30,buy,any,ISO 4762 - M4 x 30 - 8.8,2,,,2,,,,,,,,,,,cap_screw,catalogue,
+ARM-717,Socket cap screw M5 x 14,buy,any,ISO 4762 - M5 x 14 - 8.8,1,,,,,,,1,,,,,,,cap_screw,catalogue,
+ARM-718,Socket cap screw M5 x 25,buy,any,ISO 4762 - M5 x 25 - 8.8,2,,,2,,,,,,,,,,,cap_screw,catalogue,
+ARM-719,Socket cap screw M5 x 60,buy,any,ISO 4762 - M5 x 60 - 8.8,8,4,4,,,,,,,,,,,,cap_screw,catalogue,
+ARM-720,Socket cap screw M6 x 16,buy,any,ISO 4762 - M6 x 16 - 8.8,1,,1,,,,,,,,,,,,cap_screw,catalogue,
+ARM-721,Socket cap screw M6 x 20,buy,any,ISO 4762 - M6 x 20 - 8.8,1,1,,,,,,,,,,,,,cap_screw,catalogue,
+ARM-722,Socket cap screw M6 x 30,buy,any,ISO 4762 - M6 x 30 - 8.8,2,,2,,,,,,,,,,,,cap_screw,catalogue,
+ARM-723,Countersunk socket screw M3 x 22,buy,any,ISO 10642 - M3 x 22 - 8.8,4,,,,,,,4,,,,,,,flat_screw,catalogue,
+ARM-724,Countersunk socket screw M4 x 8,buy,any,ISO 10642 - M4 x 8 - 8.8,8,4,4,,,,,,,,,,,,flat_screw,catalogue,
+ARM-725,Countersunk socket screw M4 x 10,buy,any,ISO 10642 - M4 x 10 - 8.8,21,,11,10,,,,,,,,,,,flat_screw,catalogue,
+ARM-726,Countersunk socket screw M5 x 25,buy,any,ISO 10642 - M5 x 25 - 8.8,8,8,,,,,,,,,,,,,flat_screw,catalogue,
+ARM-727,Hex nut M2,buy,any,ISO 4032 - M2 - 8,8,2,2,2,,2,,,,,,,,,hex_nut,catalogue,
+ARM-728,Hex nut M4,buy,any,ISO 4032 - M4 - 8,10,,6,,,4,,,,,,,,,hex_nut,catalogue,
+ARM-729,Washer 18 x 5.3 mm,buy,any,,1,,,,,,,1,,,,,,,clamp_washer,catalogue,Outside x bore
+ARM-730,Washer 9 x 3.2 mm,buy,any,,4,,,,,4,,,,,,,,,clamp_washer,catalogue,Outside x bore
+ARM-731,Washer 9 x 4.3 mm,buy,any,,2,,,2,,,,,,,,,,,clamp_washer,catalogue,Outside x bore

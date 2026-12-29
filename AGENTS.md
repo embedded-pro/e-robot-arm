@@ -183,6 +183,8 @@ Scope: host tools that people install and run, GUI or console.
     install-tested by `build-tools.yml` on every pull request and attached to releases. `tool-installers.md`.
 - `integration_tests/` — cucumber-cpp: `features/`, `steps/`, `support/`, `hooks/`, `main/`. Steps bind Gherkin
   lines with `GIVEN`/`WHEN`/`THEN`/`STEP` and share state through the cucumber `context`.
+- `hardware/arm-mechanics/` — the arm's mechanics: BOM with part numbers, drawings, CAD, specification
+  (`docs/specification.md`). A concept, not built; the arm profile and the reference arm do not use its numbers yet.
 - `infra/` — submodules, each pinned to its `main`: `embedded-infra-lib` (bounded containers, `emil_*` CMake,
   toolchains), `numerical-toolbox` (PID, filters, math; reuse it), `robotics-toolbox` (`robotics/...`),
   `e-foc-protocol` (motor CAN contract, `FocMotorCanClient`), `ui-cpp` (UI primitives, Qt backend opt-in),
